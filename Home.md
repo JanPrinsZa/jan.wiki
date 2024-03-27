@@ -1,24 +1,10 @@
 # Table of Contents
 1. [Creating a new Company](#Heading-1)
-2. [My Topic subtitle](#my-topic-subtitle)
+2. [My Topic subtitle](
+***
+#creating-a-new-company)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Heading 1
+# Creating a new company
 
 Creating a New Company
 
