@@ -1,15 +1,25 @@
+# Table of Contents
+1. [Creating a new Company](#Heading-1)
+2. [My Topic subtitle](#my-topic-subtitle)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Heading 1
 
-## Heading 2
+Creating a New Company
 
-### Heading 3
-
-Welcome to the Jan wiki!
-
-| JAN | JAN2 | JAN3 |
---- |--- |--- |
-| 1 | 2 | 3 |
-
-
-
-[Email the Genius](mailto:jan.prins@sage.com)
+To create a company, click on File... New 
